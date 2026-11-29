@@ -3,7 +3,7 @@ package pe.edu.unsch.infraestructura;
 
 
 
-import pe.edu.unsch.aplicacion.MovimientoRepository;
+import pe.edu.unsch.aplicacion.puertos.MovimientoRepository;
 
 import java.io.FileWriter;
 import java.io.IOException;
