@@ -1,4 +1,4 @@
-package pe.edu.unsch.infraestructura;
+package pe.edu.unsch.infraestructura.salida;
 
 import pe.edu.unsch.aplicacion.puertos.MovimientoRepository;
 

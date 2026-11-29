@@ -48,3 +48,4 @@ Se verificó el registro de una cuenta, la restricción de una segunda cuenta, l
 También se contemplaron las pruebas de retiro, saldo insuficiente y consulta de saldo, con el propósito de comprobar que las operaciones no afecten incorrectamente el dinero disponible.
 
 Las pruebas constituyen una evidencia del funcionamiento del sistema y permiten identificar posibles errores antes de considerar finalizada la implementación.
+

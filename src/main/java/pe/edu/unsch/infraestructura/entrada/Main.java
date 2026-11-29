@@ -1,10 +1,10 @@
 
-package pe.edu.unsch;
+package pe.edu.unsch.infraestructura.entrada;
 
 import pe.edu.unsch.aplicacion.CuentaService;
 import pe.edu.unsch.aplicacion.puertos.CuentaUseCase;
 import pe.edu.unsch.aplicacion.puertos.MovimientoRepository;
-import pe.edu.unsch.infraestructura.MemoriaMovimientoRepository;
+import pe.edu.unsch.infraestructura.salida.MemoriaMovimientoRepository;
 
 import java.math.BigDecimal;
 import java.util.Scanner;

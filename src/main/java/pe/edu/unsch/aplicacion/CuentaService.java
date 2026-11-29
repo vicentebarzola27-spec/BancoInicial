@@ -1,11 +1,13 @@
+
 package pe.edu.unsch.aplicacion;
 
-
+import pe.edu.unsch.aplicacion.puertos.CuentaUseCase;
+import pe.edu.unsch.aplicacion.puertos.MovimientoRepository;
 import pe.edu.unsch.dominio.CuentaBancaria;
 
 import java.math.BigDecimal;
 
-public class CuentaService {
+public class CuentaService implements CuentaUseCase {
 
     private CuentaBancaria cuenta;
     private final MovimientoRepository repository;
@@ -14,9 +16,8 @@ public class CuentaService {
         this.repository = repository;
     }
 
-    public void registrarCuenta(
-            String titular,
-            BigDecimal saldoInicial) {
+    @Override
+    public void registrarCuenta(String titular, BigDecimal saldoInicial) {
 
         if (cuenta != null) {
             throw new IllegalStateException(
@@ -32,6 +33,7 @@ public class CuentaService {
         );
     }
 
+    @Override
     public void depositar(BigDecimal monto) {
 
         verificarCuenta();
@@ -45,6 +47,7 @@ public class CuentaService {
         );
     }
 
+    @Override
     public void retirar(BigDecimal monto) {
 
         verificarCuenta();
@@ -58,11 +61,20 @@ public class CuentaService {
         );
     }
 
-    public CuentaBancaria consultarSaldo() {
+    @Override
+    public BigDecimal consultarSaldo() {
 
         verificarCuenta();
 
-        return cuenta;
+        return cuenta.getSaldo();
+    }
+
+    @Override
+    public String consultarTitular() {
+
+        verificarCuenta();
+
+        return cuenta.getTitular();
     }
 
     private void verificarCuenta() {
